@@ -4,15 +4,21 @@ Explore new features, improvements, and bug fixes for ODiiN, MSP, and Asgarrd.
 
 Release notes are currently available in Korean.
 
-## Latest Updates · December 2, 2026
+## Latest Updates · December 9, 2026
 
 | Service | Highlights | Release Notes |
 | --- | --- | --- |
-| **ODiiN** | Azure Traffic Manager, Network Watcher, Firewall policies, Backup vaults, API connections, SQL Managed Instance pools, and governance, GCP Cloud KMS, Identity-Aware Proxy, VM Manager, Parameter Manager, Cloud Tasks, and Cloud Scheduler, and a faster login screen | [Read in Korean](ODIIN/202612/2026-12-02.md) |
-| **MSP** | Fixed operators and viewers being unable to load goals and scenarios in KPI settings | [Read in Korean](MSP/202612/2026-12-02.md) |
-| **Asgarrd** | Home screens for personal accounts and new workspaces, automatic Mailplug IMAP setup from the desktop app, a redesigned notification panel with app version checks, and fixes for domain connection recovery and the Windows app | [Read in Korean](ASGARRD/202612/2026-12-02.md) |
+| **ODiiN** | GCP Artifact Registry, Cloud Deploy, Eventarc, connectivity tests, Secret Manager, Cloud Router, and Cloud VPN tunnels, Azure Logic Apps workflows, integration accounts, and Event Hubs, and faster per-region resource counts | [Read in Korean](ODIIN/202612/2026-12-09.md) |
+| **MSP** | - | - |
+| **Asgarrd** | Attendance and leave across all workspaces in one view, member self-service mail import including former and shared accounts, redesigned work journals with live AI summaries and drafts, calendar undo, and a drive transfer panel | [Read in Korean](ASGARRD/202612/2026-12-09.md) |
 
 ## Previous Updates
+
+### December 2026
+
+| Date | ODiiN | MSP | Asgarrd |
+| --- | --- | --- | --- |
+| Dec 2 | [Azure Traffic Manager, Network Watcher, Firewall policies, Backup vaults, API connections, SQL Managed Instance pools, and governance, GCP Cloud KMS, Identity-Aware Proxy, VM Manager, Parameter Manager, Cloud Tasks, and Cloud Scheduler, and a faster login screen](ODIIN/202612/2026-12-02.md) | [Fixed operators and viewers being unable to load goals and scenarios in KPI settings](MSP/202612/2026-12-02.md) | [Home screens for personal accounts and new workspaces, automatic Mailplug IMAP setup from the desktop app, a redesigned notification panel with app version checks, and fixes for domain connection recovery and the Windows app](ASGARRD/202612/2026-12-02.md) |
 
 ### November 2026
 
